@@ -278,7 +278,9 @@ footer h3{font-size:20px;margin-bottom:8px;color:#fff}
 
 /* styl klasyczny: dopracowanie */
 :root:not([data-style]) .hcap{top:auto;bottom:12px;right:auto;left:max(5vw,16px);padding:0;background:transparent;text-shadow:0 1px 3px #000c;opacity:.9}
-:root:not([data-style]) .hero h1{font-size:clamp(42px,5.6vw,80px);line-height:1.02;max-width:16ch}
+:root:not([data-style]) .hero h1{font-size:clamp(40px,5vw,76px);line-height:1.04;max-width:none}
+.hero h1 .l{display:block}
+@media(min-width:900px){:root:not([data-style]) .hero h1 .l{white-space:nowrap}:root:not([data-style]) .hero h1{width:max-content;max-width:calc(100vw - 2*max(5vw,16px))}}
 :root:not([data-style]) .htxt::before{content:"";display:block;width:56px;height:3px;background:var(--gold);margin-bottom:22px}
 :root:not([data-style]) .sched li.past{opacity:1}
 :root:not([data-style]) .sched li.past .t,:root:not([data-style]) .sched li.past small{color:var(--mute)}
@@ -307,7 +309,7 @@ footer h3{font-size:20px;margin-bottom:8px;color:#fff}
  <div class="hero">
   <img class="hbg" src="img/hero-wnetrze.jpg" alt="Wnętrze gotyckiego kościoła św. Bartłomieja w Staszowie" fetchpriority="high"><span class="hcap">Wnętrze kościoła św. Bartłomieja. Fot. Grzegorz Niziałek</span>
   <div class="htxt"><div>
-   <h1>Parafia św. Bartłomieja Apostoła w Staszowie</h1>
+   <h1><span class="l">Parafia św. Bartłomieja</span> <span class="l">Apostoła w&nbsp;Staszowie</span></h1>
    <p>Trzy kościoły, jedna wspólnota. Sprawdź Msze na dziś, załatw sprawę w kancelarii albo po prostu wpisz, czego szukasz.</p>
    <div class="srch" role="search">
     <svg viewBox="0 0 24 24" fill="none" stroke="#8b1a2b" stroke-width="2.4" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l7 7"/></svg>
